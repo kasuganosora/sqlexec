@@ -269,4 +269,4 @@ go get github.com/kasuganosora/sqlexec
 
 ## 协议 / License
 
-[MIT](LICENSE)
+[MITNC-1.0](LICENSE)
